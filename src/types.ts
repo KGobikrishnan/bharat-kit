@@ -140,7 +140,7 @@ export interface FormatINROptions {
   shortUnit?: boolean;
 }
 
-export type SupportedLanguage = 'en' | 'hi' | 'ta';
+export type SupportedLanguage = 'en' | 'hi' | 'ta' | 'ml' | 'te' | 'kn';
 
 export interface ToWordsOptions {
   /**

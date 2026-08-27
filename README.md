@@ -176,7 +176,14 @@ formatINR(50000, { symbol: false, decimals: 0 });
 ```
 
 #### `toWords(amount, options?)`
-Converts numbers to words following the Indian numbering system in **English**, **Hindi**, and **Tamil**.
+Converts numbers to words following the Indian numbering system (Units, Thousands, Lakhs, Crores) in **6 Indian Languages**:
+- **English** (`en`)
+- **Tamil** (`ta` - தமிழ்)
+- **Malayalam** (`ml` - മലയാളം)
+- **Telugu** (`te` - తెలుగు)
+- **Kannada** (`kn` - ಕನ್ನಡ)
+- **Hindi** (`hi` - हिंदी)
+
 ```typescript
 import { toWords } from 'bharat-kit';
 
@@ -184,13 +191,25 @@ import { toWords } from 'bharat-kit';
 toWords(1250000, { currency: true });
 // "Rupees Twelve Lakh Fifty Thousand Only"
 
-// Hindi (हिंदी)
-toWords(1250000, { language: 'hi', currency: true });
-// "रुपये बारह लाख पचास हज़ार मात्र"
-
 // Tamil (தமிழ்)
 toWords(1250000, { language: 'ta', currency: true });
 // "ரூபாய் பன்னிரண்டு லட்சம் ஐம்பது ஆயிரம் மட்டும்"
+
+// Malayalam (മലയാളം)
+toWords(1250000, { language: 'ml', currency: true });
+// "രൂപ പന്ത്രണ്ട് ലക്ഷം അമ്പത് ആയിരം മാത്രം"
+
+// Telugu (తెలుగు)
+toWords(1250000, { language: 'te', currency: true });
+// "రూపాయలు పన్నెండు లక్షలు యాభై వేలు మాత్రమే"
+
+// Kannada (ಕನ್ನಡ)
+toWords(1250000, { language: 'kn', currency: true });
+// "ರೂಪಾಯಿ ಹನ್ನೆರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ಮಾತ್ರ"
+
+// Hindi (हिंदी)
+toWords(1250000, { language: 'hi', currency: true });
+// "रुपये बारह लाख पचास हज़ार मात्र"
 ```
 
 #### `formatDate(date, options?)`

@@ -67,6 +67,30 @@ describe('Number to Words (toWords)', () => {
     expect(toWords(1250000, { language: 'ta' })).toBe('பன்னிரண்டு லட்சம் ஐம்பது ஆயிரம்');
     expect(toWords(500, { language: 'ta', currency: true })).toBe('ரூபாய் ஐந்நூறு மட்டும்');
   });
+
+  it('should convert numbers to Malayalam words', () => {
+    expect(toWords(0, { language: 'ml' })).toBe('പൂജ്യം');
+    expect(toWords(100, { language: 'ml' })).toBe('നൂറ്');
+    expect(toWords(1000, { language: 'ml' })).toBe('ആയിരം');
+    expect(toWords(1250000, { language: 'ml' })).toBe('പന്ത്രണ്ട് ലക്ഷം അമ്പത് ആയിരം');
+    expect(toWords(500, { language: 'ml', currency: true })).toBe('രൂപ അഞ്ഞൂറ് മാത്രം');
+  });
+
+  it('should convert numbers to Telugu words', () => {
+    expect(toWords(0, { language: 'te' })).toBe('సున్నా');
+    expect(toWords(100, { language: 'te' })).toBe('వంద');
+    expect(toWords(1000, { language: 'te' })).toBe('వెయ్యి');
+    expect(toWords(1250000, { language: 'te' })).toBe('పన్నెండు లక్షలు యాభై వేలు');
+    expect(toWords(500, { language: 'te', currency: true })).toBe('రూపాయలు ఐదు వందలు మాత్రమే');
+  });
+
+  it('should convert numbers to Kannada words', () => {
+    expect(toWords(0, { language: 'kn' })).toBe('ಸೊನ್ನೆ');
+    expect(toWords(100, { language: 'kn' })).toBe('ನೂರು');
+    expect(toWords(1000, { language: 'kn' })).toBe('ಒಂದು ಸಾವಿರ');
+    expect(toWords(1250000, { language: 'kn' })).toBe('ಹನ್ನೆರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ');
+    expect(toWords(500, { language: 'kn', currency: true })).toBe('ರೂಪಾಯಿ ಐನೂರು ಮಾತ್ರ');
+  });
 });
 
 describe('Date Formatter (formatDate)', () => {
